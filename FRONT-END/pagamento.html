@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amrl Essential - Pagamento</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>AMRL ESSENTIAL</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="chat.html">Ajuda</a>
+        </nav>
+    </header>
+
+    <main class="pagamento-container">
+
+        <h2 class="titulo-maior">Finalizar Compra</h2>
+        <p class="subtitulo">Confira os detalhes antes de prosseguir</p>
+
+        <!-- Card com informações do produto -->
+        <div id="detalhesProduto" class="efeito-card card-pagamento"></div>
+
+        <div class="efeito-card pagamento-info">
+            <p style="margin-bottom: 20px;">
+                Ao clicar em <strong>“Comprar agora”</strong>, você será redirecionado(a) para nossa
+                loja parceira oficial, onde poderá concluir seu pedido com total segurança.
+            </p>
+
+            <button id="botaoCompra" class="botao-roxo">
+                Comprar agora
+            </button>
+        </div>
+
+        <div class="info-seguranca">
+            🔒 Pagamento seguro • Plataforma oficial de parceiros
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Amrl Essential - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/pagamento.js"></script>
+
+</body>
+
+</html>

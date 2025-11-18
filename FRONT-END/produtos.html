@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amrl Essential - Produtos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>AMRL ESSENTIAL</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="diagnostico.html">Diagnóstico</a>
+            <a href="chat.html">Ajuda</a>
+        </nav>
+    </header>
+
+    <main class="produtos-container">
+
+        <h2 class="titulo-maior">Produtos Recomendados</h2>
+        <p class="subtitulo">Use os filtros abaixo para encontrar os produtos ideais para seu cabelo</p>
+
+        <section class="filtros">
+            <select id="filtroTipo">
+                <option value="">Tipo de cabelo</option>
+                <option value="Liso">Liso</option>
+                <option value="Ondulado">Ondulado</option>
+                <option value="Cacheado">Cacheado</option>
+                <option value="Crespo">Crespo</option>
+                <option value="Seco">Seco</option>
+                <option value="Oleoso">Oleoso</option>
+            </select>
+
+            <select id="filtroMarca">
+                <option value="">Marca</option>
+                <option value="Braé Divine">Braé Divine</option>
+                <option value="Braé Essential">Braé Essential</option>
+            </select>
+
+            <select id="filtroPreco">
+                <option value="">Faixa de preço</option>
+                <option value="0-40">Até R$40</option>
+                <option value="40-50">R$40 - R$50</option>
+                <option value="50-100">Acima de R$50</option>
+            </select>
+        </section>
+
+        <section id="listaProdutos" class="lista-produtos"></section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Amrl Essential - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/produtos.js"></script>
+
+</body>
+
+</html>

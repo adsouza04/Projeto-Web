@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amrl Essential - Diagnóstico Capilar</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="topo">
+    <h1>AMRL ESSENTIAL</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="chat.html">Ajuda</a>
+    </nav>
+  </header>
+
+  <main class="diagnostico-container efeito-card">
+    <h2 class="titulo-maior">Diagnóstico Capilar</h2>
+    <p>Responda abaixo e descubra a rotina ideal para o seu cabelo 💜</p>
+
+    <form id="formDiagnostico" class="form-estilizado">
+
+      <label>1. Tipo de cabelo:</label>
+      <select id="tipoCabelo" required>
+        <option value="">Selecione</option>
+        <option value="Liso">Liso</option>
+        <option value="Ondulado">Ondulado</option>
+        <option value="Cacheado">Cacheado</option>
+        <option value="Crespo">Crespo</option>
+      </select>
+
+      <label>2. Oleosidade:</label>
+      <select id="oleosidade" required>
+        <option value="">Selecione</option>
+        <option value="Oleoso">Oleoso</option>
+        <option value="Seco">Seco</option>
+        <option value="Normal">Normal</option>
+      </select>
+
+      <label>3. Usa química?</label>
+      <select id="quimica" required>
+        <option value="">Selecione</option>
+        <option value="Sim">Sim</option>
+        <option value="Não">Não</option>
+      </select>
+
+      <label>4. Aspecto geral:</label>
+      <select id="aspecto" required>
+        <option value="">Selecione</option>
+        <option value="Ressecado">Ressecado</option>
+        <option value="Brilhante">Brilhante</option>
+        <option value="Sem brilho">Sem brilho</option>
+      </select>
+
+      <label>5. Quebra com facilidade?</label>
+      <select id="quebra" required>
+        <option value="">Selecione</option>
+        <option value="Sim">Sim</option>
+        <option value="Não">Não</option>
+      </select>
+
+      <label>6. Uso de chapinha/secador:</label>
+      <select id="calor" required>
+        <option value="">Selecione</option>
+        <option value="Sempre">Sempre</option>
+        <option value="Às vezes">Às vezes</option>
+        <option value="Raramente">Raramente</option>
+      </select>
+
+      <label>7. Frequência de lavagem:</label>
+      <select id="lavagem" required>
+        <option value="">Selecione</option>
+        <option value="Todo dia">Todo dia</option>
+        <option value="A cada 2 dias">A cada 2 dias</option>
+        <option value="Poucas vezes por semana">Poucas vezes por semana</option>
+      </select>
+
+      <button type="submit" class="botao">Ver resultado</button>
+    </form>
+
+    <div id="resultado" class="resultado"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 Amrl Essential - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/diagnostico.js"></script>
+
+</body>
+
+</html>
