@@ -1,22 +1,45 @@
-// Simulação de API local de produtos
+const API_BASE_URL = "http://localhost:3000/produtos";
 
-const produtos = [
-    { id: 1, nome: "Shampoo Hidratante", tipo: "Seco", marca: "Braé Divine", preco: 38.90, recomendacao: "Hidratação profunda" },
-    { id: 2, nome: "Condicionador Nutritivo", tipo: "Crespo", marca: "Braé Divine", preco: 47.94, recomendacao: "Nutrição intensa" },
-    { id: 3, nome: "Máscara Restauradora", tipo: "Cacheado", marca: "Braé Essential", preco: 89.94, recomendacao: "Reconstrução capilar" },
-    { id: 4, nome: "Shampoo Equilibrante", tipo: "Oleoso", marca: "Braé Essential", preco: 59.92, recomendacao: "Controle da oleosidade" },
-    { id: 5, nome: "Leave-in Protetor", tipo: "Liso", marca: "Braé Divine", preco: 76.92, recomendacao: "Proteção térmica" },
-    { id: 6, nome: "Óleo Capilar", tipo: "Ondulado", marca: "Braé Essential", preco: 59.95, recomendacao: "Brilho e nutrição" }
-];
-
-function buscarProdutos() {
-    return produtos;
+async function buscarProdutos() {
+    try {
+        const response = await fetch(API_BASE_URL);
+        if (!response.ok) {
+            throw new Error(`Erro ao buscar produtos: ${response.statusText}`);
+        }
+        return await response.json();
+    } catch (error) {
+        console.error("Falha ao carregar produtos:", error);
+        return [];
+    }
 }
 
-function buscarProdutoPorTipo(tipoCabelo) {
-    return produtos.find(p => p.tipo === tipoCabelo);
+async function buscarProdutoCompleto(tipoCabelo, oleosidade) {
+    try {
+        const response = await fetch(`${API_BASE_URL}?tipo=${tipoCabelo}&condicao=${oleosidade}`);
+
+        if (!response.ok) {
+            throw new Error(`Erro ao buscar produto: ${response.statusText}`);
+        }
+        const produtos = await response.json();
+        return produtos.length > 0 ? produtos[0] : null;
+    } catch (error) {
+        console.error("Falha ao buscar produto:", error);
+        return null;
+    }
 }
 
-function buscarProdutoPorId(id) {
-    return produtos.find(p => p.id === id);
+async function buscarProdutoPorId(id) {
+    try {
+        const response = await fetch(`${API_BASE_URL}?id=${id}`);
+
+        if (!response.ok) {
+            throw new Error(`Erro ao buscar produto por ID: ${response.statusText}`);
+        }
+
+        const produtos = await response.json();
+        return produtos.length > 0 ? produtos[0] : null;
+    } catch (error) {
+        console.error("Falha ao buscar produto por ID:", error);
+        return null;
+    }
 }

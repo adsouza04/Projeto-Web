@@ -1,0 +1,58 @@
+{
+    "produtos": [
+        {
+            "id": 1,
+            "nome": "Shampoo Hidratante (Seco)",
+            "tipo": "Liso",
+            "condicao": "Seco",
+            "marca": "Braé Divine",
+            "preco": 38.90,
+            "recomendacao": "Hidratação profunda para liso seco"
+        },
+        {
+            "id": 2,
+            "nome": "Condicionador Nutritivo",
+            "tipo": "Crespo",
+            "condicao": "Normal",
+            "marca": "Braé Divine",
+            "preco": 47.94,
+            "recomendacao": "Nutrição intensa para crespos"
+        },
+        {
+            "id": 3,
+            "nome": "Máscara Restauradora",
+            "tipo": "Cacheado",
+            "condicao": "Ressecado",
+            "marca": "Braé Essential",
+            "preco": 89.94,
+            "recomendacao": "Reconstrução capilar para cachos danificados"
+        },
+        {
+            "id": 4,
+            "nome": "Shampoo Equilibrante (Oleoso)",
+            "tipo": "Liso",
+            "condicao": "Oleoso",
+            "marca": "Braé Essential",
+            "preco": 59.92,
+            "recomendacao": "Controle da oleosidade para liso oleoso"
+        },
+        {
+            "id": 5,
+            "nome": "Leave-in Protetor",
+            "tipo": "Liso",
+            "condicao": "Normal",
+            "marca": "Braé Divine",
+            "preco": 76.92,
+            "recomendacao": "Proteção térmica para fios lisos"
+        },
+        {
+            "id": 6,
+            "nome": "Óleo Capilar",
+            "tipo": "Ondulado",
+            "condicao": "Normal",
+            "marca": "Braé Essential",
+            "preco": 59.95,
+            "recomendacao": "Brilho e nutrição para ondas"
+        }
+    ]
+}

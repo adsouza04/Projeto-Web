@@ -1,10 +1,10 @@
+
 document.addEventListener("DOMContentLoaded", () => {
     const loginSection = document.getElementById("login-section");
     const cadastroSection = document.getElementById("cadastro-section");
     const mostrarCadastro = document.getElementById("mostrarCadastro");
     const mostrarLogin = document.getElementById("mostrarLogin");
 
-    // alternar entre login e cadastro
     mostrarCadastro?.addEventListener("click", () => {
         loginSection.style.display = "none";
         cadastroSection.style.display = "block";
@@ -15,7 +15,6 @@ document.addEventListener("DOMContentLoaded", () => {
         loginSection.style.display = "block";
     });
 
-    // Cadastro
     const cadastroForm = document.getElementById("cadastroForm");
     cadastroForm?.addEventListener("submit", (e) => {
         e.preventDefault();
@@ -33,7 +32,6 @@ document.addEventListener("DOMContentLoaded", () => {
         loginSection.style.display = "block";
     });
 
-    // Login
     const loginForm = document.getElementById("loginForm");
     loginForm?.addEventListener("submit", (e) => {
         e.preventDefault();

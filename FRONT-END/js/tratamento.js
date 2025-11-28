@@ -1,22 +1,29 @@
-document.addEventListener("DOMContentLoaded", () => {
-    const infoDiv = document.getElementById("infoTratamento");
+document.addEventListener("DOMContentLoaded", async () => {
+  const infoDiv = document.getElementById("infoTratamento");
 
-    // Recupera o último tipo de cabelo selecionado (simulação)
-    const usuario = JSON.parse(localStorage.getItem("usuario"));
-    const tipoCabelo = localStorage.getItem("tipoCabeloSelecionado") || "Liso";
+  const tipoCabelo = localStorage.getItem("tipoCabeloSelecionado") || "Não informado";
+  const oleosidade = localStorage.getItem("oleosidadeSelecionada") || "Não informado";
 
-    const produto = buscarProdutoPorTipo(tipoCabelo);
+  const produto = await buscarProdutoCompleto(tipoCabelo, oleosidade);
 
-    if (produto) {
-        infoDiv.innerHTML = `
-      <h3>${produto.nome}</h3>
-      <p><strong>Tipo de cabelo:</strong> ${tipoCabelo}</p>
-      <p><strong>Indicação:</strong> ${produto.recomendacao}</p>
-      <p>Esse produto ajuda a manter a saúde e o brilho dos seus fios, trazendo resultados visíveis desde o primeiro uso.</p>
+  let html = `
+    <h3>Rotina recomendada</h3>
+    <p><strong>Tipo de cabelo:</strong> ${tipoCabelo}</p>
+    <p><strong>Condição:</strong> ${oleosidade}</p>
+  `;
+
+  if (produto) {
+    html += `
+      <h4>Produto recomendado</h4>
+      <p><strong>${produto.nome}</strong></p>
+      <p>${produto.recomendacao}</p>
     `;
-    } else {
-        infoDiv.innerHTML = `
-      <p>Não foi possível encontrar um produto para o tipo de cabelo informado.</p>
+  } else {
+    html += `
+      <p><strong>Nenhum produto específico encontrado para essa combinação.</strong></p>
+      <p>Recomendamos iniciar com uma rotina básica de hidratação e nutrição.</p>
     `;
-    }
+  }
+
+  infoDiv.innerHTML = html;
 });

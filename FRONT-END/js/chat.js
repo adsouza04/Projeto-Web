@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const input = document.getElementById("mensagemUsuario");
     const botao = document.getElementById("enviarMensagem");
 
-    let ultimoAssunto = null; // guarda o tema anterior
+    let ultimoAssunto = null;
 
     function adicionarMensagem(texto, classe) {
         const msg = document.createElement("div");
